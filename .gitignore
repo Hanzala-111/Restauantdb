@@ -1,2 +1,3 @@
 *.log
-des/
+/des/
+status/des/
